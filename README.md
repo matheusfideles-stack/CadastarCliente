@@ -66,7 +66,7 @@ App.java  →  IClienteDAO  →  ClienteMapDAO
  
 1. Clone o repositório
 ```bash
-git clone https://github.com/matheusfideles/cadastro-clientes.git
+git clone https://github.com/matheusfideles-stack/CadastarCliente.git
 ```
  
 2. Abra o projeto no IntelliJ IDEA
